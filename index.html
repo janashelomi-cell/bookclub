@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Page Turners Book Club</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">📚</span>
+        <span class="logo-text">The Page Turners</span>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#current-book">Current Book</a></li>
+        <li><a href="#meetings">Meetings</a></li>
+        <li><a href="#past-books">Past Reads</a></li>
+        <li><a href="#join">Join Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to</p>
+      <h1>The Page Turners</h1>
+      <p class="tagline">
+        A community of readers who love to explore, discuss, and celebrate great books.
+      </p>
+      <a href="#join" class="btn btn-primary">Join Our Club</a>
+    </div>
+    <div class="book-stack" aria-hidden="true">
+      <div class="book book-1"></div>
+      <div class="book book-2"></div>
+      <div class="book book-3"></div>
+    </div>
+  </header>
+
+  <!-- ===== CURRENT BOOK ===== -->
+  <section id="current-book" class="current-book">
+    <div class="container">
+      <h2 class="section-title">Currently Reading</h2>
+      <div class="book-feature">
+        <div class="book-cover-wrapper">
+          <div class="book-cover">
+            <div class="cover-spine"></div>
+            <div class="cover-front">
+              <span class="cover-title">The Midnight Library</span>
+              <span class="cover-author">Matt Haig</span>
+            </div>
+          </div>
+        </div>
+        <div class="book-details">
+          <span class="badge">May 2026 Pick</span>
+          <h3>The Midnight Library</h3>
+          <p class="author">by Matt Haig</p>
+          <p class="description">
+            Between life and death there is a library, and within that library the shelves go on
+            forever. Every book provides a chance to try another life you could have lived—to see
+            how things would be if you had made other choices. Would you have done anything
+            different, if you had the chance to undo your regrets?
+          </p>
+          <div class="book-meta">
+            <div class="meta-item">
+              <span class="meta-label">Pages</span>
+              <span class="meta-value">304</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Genre</span>
+              <span class="meta-value">Literary Fiction</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Discussion</span>
+              <span class="meta-value">June 5, 2026</span>
+            </div>
+          </div>
+          <div class="discussion-questions">
+            <h4>Discussion Questions</h4>
+            <ul>
+              <li>How do Nora's regrets shape her choices in the Midnight Library?</li>
+              <li>What does the novel say about the nature of happiness and fulfillment?</li>
+              <li>Which alternate life would you choose, if given the chance?</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MEETINGS ===== -->
+  <section id="meetings" class="meetings">
+    <div class="container">
+      <h2 class="section-title">Upcoming Meetings</h2>
+      <div class="meetings-grid">
+        <div class="meeting-card upcoming">
+          <div class="meeting-date">
+            <span class="day">05</span>
+            <span class="month">JUN</span>
+          </div>
+          <div class="meeting-info">
+            <h3>Monthly Discussion</h3>
+            <p>The Midnight Library · Matt Haig</p>
+            <p class="meeting-detail">🕖 6:30 PM – 8:30 PM</p>
+            <p class="meeting-detail">📍 Riverside Public Library, Room B</p>
+          </div>
+          <span class="badge badge-next">Next Up</span>
+        </div>
+        <div class="meeting-card">
+          <div class="meeting-date">
+            <span class="day">03</span>
+            <span class="month">JUL</span>
+          </div>
+          <div class="meeting-info">
+            <h3>Monthly Discussion</h3>
+            <p>TBD – July Pick</p>
+            <p class="meeting-detail">🕖 6:30 PM – 8:30 PM</p>
+            <p class="meeting-detail">📍 Riverside Public Library, Room B</p>
+          </div>
+        </div>
+        <div class="meeting-card">
+          <div class="meeting-date">
+            <span class="day">07</span>
+            <span class="month">AUG</span>
+          </div>
+          <div class="meeting-info">
+            <h3>Monthly Discussion</h3>
+            <p>TBD – August Pick</p>
+            <p class="meeting-detail">🕖 6:30 PM – 8:30 PM</p>
+            <p class="meeting-detail">📍 Riverside Public Library, Room B</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PAST BOOKS ===== -->
+  <section id="past-books" class="past-books">
+    <div class="container">
+      <h2 class="section-title">Past Reads</h2>
+      <div class="books-grid" id="pastBooksGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== JOIN ===== -->
+  <section id="join" class="join">
+    <div class="container">
+      <h2 class="join-title">Join The Page Turners</h2>
+      <p class="join-intro">
+        We welcome readers of all backgrounds and tastes. Our club meets monthly to discuss a wide
+        range of genres — from literary fiction to memoirs to mysteries.
+      </p>
+      <div class="join-features">
+        <div class="feature">
+          <span class="feature-icon">📖</span>
+          <h4>Monthly Reads</h4>
+          <p>One book per month, chosen democratically by members.</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">💬</span>
+          <h4>Lively Discussions</h4>
+          <p>Guided conversations that go beyond the page.</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">🤝</span>
+          <h4>Great Community</h4>
+          <p>Meet fellow book lovers in a welcoming, casual setting.</p>
+        </div>
+      </div>
+      <form class="join-form" id="joinForm" novalidate>
+        <h3>RSVP / Get in Touch</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message <span class="optional">(optional)</span></label>
+          <textarea id="message" name="message" rows="3" placeholder="Any questions or comments?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold">Send Message</button>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-icon">📚</span>
+          <span class="logo-text">The Page Turners</span>
+          <p>Reading together since 2020</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#current-book">Current Book</a>
+          <a href="#meetings">Meetings</a>
+          <a href="#past-books">Past Reads</a>
+          <a href="#join">Join Us</a>
+        </nav>
+      </div>
+      <p class="footer-copy">&copy; 2026 The Page Turners Book Club. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
